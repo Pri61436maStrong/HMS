@@ -1,0 +1,331 @@
+nohup: ignoring input
+============================================================
+[Batch Test Start]
+Project dir     : /vol/lh/HSMS/Localop_V10
+Checkpoint root : /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06
+Result root     : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06
+GPU             : 0
+Dataset         : Pavia
+Scale ratio     : 4
+Start time      : 2026-05-20 10:32:35
+============================================================
+[Python Config]
+Project dir     : /vol/lh/HSMS/Localop_V10
+Checkpoint root : /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06
+Result root     : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06
+Log root        : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs
+
+[2026-05-20 10:32:35] Running bicubic only baseline
+[Done Bicubic] {'PSNR': 24.38893, 'RMSE': 15.384865, 'ERGAS': 14.97039, 'SAM': 8.501014}
+
+[2026-05-20 10:32:41] Testing A1_global_only | seed=123 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_123/run_1/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_123_run_1_test.log
+[Done] {'PSNR': 25.088597, 'RMSE': 14.194181, 'ERGAS': 13.794026, 'SAM': 7.932301}
+
+[2026-05-20 10:32:49] Testing A1_global_only | seed=123 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_123/run_2/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_123_run_2_test.log
+[Done] {'PSNR': 25.088597, 'RMSE': 14.194181, 'ERGAS': 13.794026, 'SAM': 7.932301}
+
+[2026-05-20 10:32:56] Testing A1_global_only | seed=123 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_123/run_3/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_123_run_3_test.log
+[Done] {'PSNR': 25.088597, 'RMSE': 14.194181, 'ERGAS': 13.794026, 'SAM': 7.932301}
+
+[2026-05-20 10:33:05] Testing A1_global_only | seed=123 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_123/run_4/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_123_run_4_test.log
+[Done] {'PSNR': 25.088597, 'RMSE': 14.194181, 'ERGAS': 13.794026, 'SAM': 7.932301}
+
+[2026-05-20 10:33:13] Testing A1_global_only | seed=456 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_456/run_1/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_456_run_1_test.log
+[Done] {'PSNR': 25.08847, 'RMSE': 14.194387, 'ERGAS': 13.780289, 'SAM': 7.935635}
+
+[2026-05-20 10:33:22] Testing A1_global_only | seed=456 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_456/run_2/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_456_run_2_test.log
+[Done] {'PSNR': 25.08847, 'RMSE': 14.194387, 'ERGAS': 13.780289, 'SAM': 7.935635}
+
+[2026-05-20 10:33:31] Testing A1_global_only | seed=456 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_456/run_3/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_456_run_3_test.log
+[Done] {'PSNR': 25.08847, 'RMSE': 14.194387, 'ERGAS': 13.780289, 'SAM': 7.935635}
+
+[2026-05-20 10:33:41] Testing A1_global_only | seed=456 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_456/run_4/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_456_run_4_test.log
+[Done] {'PSNR': 25.08847, 'RMSE': 14.194387, 'ERGAS': 13.780289, 'SAM': 7.935635}
+
+[2026-05-20 10:33:50] Testing A1_global_only | seed=789 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_789/run_1/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_789_run_1_test.log
+[Done] {'PSNR': 25.083407, 'RMSE': 14.202664, 'ERGAS': 13.807271, 'SAM': 7.908464}
+
+[2026-05-20 10:34:01] Testing A1_global_only | seed=789 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_789/run_2/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_789_run_2_test.log
+[Done] {'PSNR': 25.083407, 'RMSE': 14.202664, 'ERGAS': 13.807271, 'SAM': 7.908464}
+
+[2026-05-20 10:34:08] Testing A1_global_only | seed=789 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_789/run_3/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_789_run_3_test.log
+[Done] {'PSNR': 25.083407, 'RMSE': 14.202664, 'ERGAS': 13.807271, 'SAM': 7.908464}
+
+[2026-05-20 10:34:16] Testing A1_global_only | seed=789 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A1_global_only/seed_789/run_4/LocalOpNet_AELF_global/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A1_global_only_seed_789_run_4_test.log
+[Done] {'PSNR': 25.083407, 'RMSE': 14.202664, 'ERGAS': 13.807271, 'SAM': 7.908464}
+
+[2026-05-20 10:34:23] Testing A2_local_only | seed=123 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_123/run_1/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_123_run_1_test.log
+[Done] {'PSNR': 39.514751, 'RMSE': 2.696514, 'ERGAS': 3.03502, 'SAM': 3.701471}
+
+[2026-05-20 10:34:33] Testing A2_local_only | seed=123 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_123/run_2/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_123_run_2_test.log
+[Done] {'PSNR': 39.29667, 'RMSE': 2.765074, 'ERGAS': 3.141895, 'SAM': 3.695003}
+
+[2026-05-20 10:34:43] Testing A2_local_only | seed=123 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_123/run_3/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_123_run_3_test.log
+[Done] {'PSNR': 39.268637, 'RMSE': 2.774012, 'ERGAS': 3.125813, 'SAM': 3.759808}
+
+[2026-05-20 10:34:53] Testing A2_local_only | seed=123 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_123/run_4/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_123_run_4_test.log
+[Done] {'PSNR': 39.53259, 'RMSE': 2.690981, 'ERGAS': 3.030996, 'SAM': 3.644996}
+
+[2026-05-20 10:35:04] Testing A2_local_only | seed=456 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_456/run_1/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_456_run_1_test.log
+[Done] {'PSNR': 39.502174, 'RMSE': 2.700421, 'ERGAS': 3.0653, 'SAM': 3.646359}
+
+[2026-05-20 10:35:15] Testing A2_local_only | seed=456 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_456/run_2/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_456_run_2_test.log
+[Done] {'PSNR': 39.05165, 'RMSE': 2.844184, 'ERGAS': 3.266224, 'SAM': 3.721974}
+
+[2026-05-20 10:35:26] Testing A2_local_only | seed=456 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_456/run_3/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_456_run_3_test.log
+[Done] {'PSNR': 38.935804, 'RMSE': 2.882372, 'ERGAS': 3.322237, 'SAM': 3.758748}
+
+[2026-05-20 10:35:38] Testing A2_local_only | seed=456 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_456/run_4/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_456_run_4_test.log
+[Done] {'PSNR': 38.971913, 'RMSE': 2.870414, 'ERGAS': 3.308156, 'SAM': 3.75529}
+
+[2026-05-20 10:35:48] Testing A2_local_only | seed=789 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_789/run_1/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_789_run_1_test.log
+[Done] {'PSNR': 39.648161, 'RMSE': 2.655413, 'ERGAS': 2.996042, 'SAM': 3.675897}
+
+[2026-05-20 10:36:02] Testing A2_local_only | seed=789 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_789/run_2/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_789_run_2_test.log
+[Done] {'PSNR': 39.566096, 'RMSE': 2.680621, 'ERGAS': 3.029751, 'SAM': 3.678612}
+
+[2026-05-20 10:36:15] Testing A2_local_only | seed=789 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_789/run_3/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_789_run_3_test.log
+[Done] {'PSNR': 39.645595, 'RMSE': 2.656198, 'ERGAS': 2.969763, 'SAM': 3.653397}
+
+[2026-05-20 10:36:28] Testing A2_local_only | seed=789 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A2_local_only/seed_789/run_4/LocalOpNet_AELF_local/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A2_local_only_seed_789_run_4_test.log
+[Done] {'PSNR': 39.248399, 'RMSE': 2.780483, 'ERGAS': 3.188162, 'SAM': 3.684454}
+
+[2026-05-20 10:36:39] Testing A3_local_global_delta | seed=123 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_123/run_1/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_123_run_1_test.log
+[Done] {'PSNR': 39.840218, 'RMSE': 2.597343, 'ERGAS': 2.866286, 'SAM': 3.676901}
+
+[2026-05-20 10:37:18] Testing A3_local_global_delta | seed=123 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_123/run_2/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_123_run_2_test.log
+[Done] {'PSNR': 39.775856, 'RMSE': 2.616661, 'ERGAS': 2.891279, 'SAM': 3.662671}
+
+[2026-05-20 10:37:29] Testing A3_local_global_delta | seed=123 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_123/run_3/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_123_run_3_test.log
+[Done] {'PSNR': 39.882337, 'RMSE': 2.584779, 'ERGAS': 2.851636, 'SAM': 3.656874}
+
+[2026-05-20 10:37:43] Testing A3_local_global_delta | seed=123 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_123/run_4/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_123_run_4_test.log
+[Done] {'PSNR': 39.807838, 'RMSE': 2.607044, 'ERGAS': 2.871681, 'SAM': 3.5937}
+
+[2026-05-20 10:37:55] Testing A3_local_global_delta | seed=456 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_456/run_1/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_456_run_1_test.log
+[Done] {'PSNR': 39.668394, 'RMSE': 2.649235, 'ERGAS': 2.953733, 'SAM': 3.638359}
+
+[2026-05-20 10:38:08] Testing A3_local_global_delta | seed=456 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_456/run_2/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_456_run_2_test.log
+[Done] {'PSNR': 39.771666, 'RMSE': 2.617923, 'ERGAS': 2.90678, 'SAM': 3.621809}
+
+[2026-05-20 10:38:23] Testing A3_local_global_delta | seed=456 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_456/run_3/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_456_run_3_test.log
+[Done] {'PSNR': 39.85154, 'RMSE': 2.59396, 'ERGAS': 2.870729, 'SAM': 3.671896}
+
+[2026-05-20 10:38:37] Testing A3_local_global_delta | seed=456 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_456/run_4/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_456_run_4_test.log
+[Done] {'PSNR': 39.620742, 'RMSE': 2.663809, 'ERGAS': 2.965426, 'SAM': 3.689051}
+
+[2026-05-20 10:38:50] Testing A3_local_global_delta | seed=789 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_789/run_1/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_789_run_1_test.log
+[Done] {'PSNR': 39.781706, 'RMSE': 2.614899, 'ERGAS': 2.860227, 'SAM': 3.595464}
+
+[2026-05-20 10:39:02] Testing A3_local_global_delta | seed=789 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_789/run_2/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_789_run_2_test.log
+[Done] {'PSNR': 39.794215, 'RMSE': 2.611136, 'ERGAS': 2.87728, 'SAM': 3.673633}
+
+[2026-05-20 10:39:16] Testing A3_local_global_delta | seed=789 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_789/run_3/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_789_run_3_test.log
+[Done] {'PSNR': 39.782497, 'RMSE': 2.614661, 'ERGAS': 2.882325, 'SAM': 3.6527}
+
+[2026-05-20 10:39:29] Testing A3_local_global_delta | seed=789 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A3_local_global_delta/seed_789/run_4/LocalOpNet_AELF_local_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A3_local_global_delta_seed_789_run_4_test.log
+[Done] {'PSNR': 39.835307, 'RMSE': 2.598812, 'ERGAS': 2.869301, 'SAM': 3.670032}
+
+[2026-05-20 10:39:43] Testing A4_full | seed=123 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_123/run_1/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_123_run_1_test.log
+[Done] {'PSNR': 40.093753, 'RMSE': 2.522624, 'ERGAS': 2.795427, 'SAM': 3.478376}
+
+[2026-05-20 10:39:55] Testing A4_full | seed=123 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_123/run_2/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_123_run_2_test.log
+[Done] {'PSNR': 40.366494, 'RMSE': 2.444643, 'ERGAS': 2.732599, 'SAM': 3.474565}
+
+[2026-05-20 10:40:04] Testing A4_full | seed=123 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_123/run_3/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_123_run_3_test.log
+[Done] {'PSNR': 40.680452, 'RMSE': 2.357857, 'ERGAS': 2.638068, 'SAM': 3.43298}
+
+[2026-05-20 10:40:12] Testing A4_full | seed=123 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_123/run_4/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_123_run_4_test.log
+[Done] {'PSNR': 40.907734, 'RMSE': 2.29696, 'ERGAS': 2.5714, 'SAM': 3.454598}
+
+[2026-05-20 10:40:20] Testing A4_full | seed=456 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_456/run_1/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_456_run_1_test.log
+[Done] {'PSNR': 40.486968, 'RMSE': 2.41097, 'ERGAS': 2.703222, 'SAM': 3.462826}
+
+[2026-05-20 10:40:28] Testing A4_full | seed=456 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_456/run_2/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_456_run_2_test.log
+[Done] {'PSNR': 40.397136, 'RMSE': 2.436034, 'ERGAS': 2.72256, 'SAM': 3.474579}
+
+[2026-05-20 10:40:36] Testing A4_full | seed=456 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_456/run_3/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_456_run_3_test.log
+[Done] {'PSNR': 40.822209, 'RMSE': 2.319689, 'ERGAS': 2.630303, 'SAM': 3.471348}
+
+[2026-05-20 10:40:44] Testing A4_full | seed=456 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_456/run_4/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_456_run_4_test.log
+[Done] {'PSNR': 40.809686, 'RMSE': 2.323036, 'ERGAS': 2.639625, 'SAM': 3.475895}
+
+[2026-05-20 10:40:52] Testing A4_full | seed=789 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_789/run_1/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_789_run_1_test.log
+[Done] {'PSNR': 40.155995, 'RMSE': 2.504612, 'ERGAS': 2.778369, 'SAM': 3.478192}
+
+[2026-05-20 10:41:00] Testing A4_full | seed=789 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_789/run_2/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_789_run_2_test.log
+[Done] {'PSNR': 40.070428, 'RMSE': 2.529407, 'ERGAS': 2.824796, 'SAM': 3.479026}
+
+[2026-05-20 10:41:08] Testing A4_full | seed=789 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_789/run_3/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_789_run_3_test.log
+[Done] {'PSNR': 40.078487, 'RMSE': 2.527062, 'ERGAS': 2.803077, 'SAM': 3.508568}
+
+[2026-05-20 10:41:16] Testing A4_full | seed=789 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A4_full/seed_789/run_4/LocalOpNet_AELF_full_gdelta/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A4_full_seed_789_run_4_test.log
+[Done] {'PSNR': 40.582044, 'RMSE': 2.384723, 'ERGAS': 2.691318, 'SAM': 3.460799}
+
+[2026-05-20 10:41:24] Testing A5_full_without_global_delta | seed=123 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_123/run_1/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_123_run_1_test.log
+[Done] {'PSNR': 40.018108, 'RMSE': 2.544689, 'ERGAS': 2.910185, 'SAM': 3.49317}
+
+[2026-05-20 10:41:32] Testing A5_full_without_global_delta | seed=123 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_123/run_2/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_123_run_2_test.log
+[Done] {'PSNR': 40.567918, 'RMSE': 2.388605, 'ERGAS': 2.740754, 'SAM': 3.435338}
+
+[2026-05-20 10:41:41] Testing A5_full_without_global_delta | seed=123 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_123/run_3/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_123_run_3_test.log
+[Done] {'PSNR': 40.583958, 'RMSE': 2.384198, 'ERGAS': 2.662171, 'SAM': 3.420183}
+
+[2026-05-20 10:41:49] Testing A5_full_without_global_delta | seed=123 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_123/run_4/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_123_run_4_test.log
+[Done] {'PSNR': 40.714817, 'RMSE': 2.348547, 'ERGAS': 2.690667, 'SAM': 3.454091}
+
+[2026-05-20 10:41:58] Testing A5_full_without_global_delta | seed=456 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_456/run_1/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_456_run_1_test.log
+[Done] {'PSNR': 40.250453, 'RMSE': 2.477522, 'ERGAS': 2.773231, 'SAM': 3.472868}
+
+[2026-05-20 10:42:07] Testing A5_full_without_global_delta | seed=456 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_456/run_2/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_456_run_2_test.log
+[Done] {'PSNR': 40.907597, 'RMSE': 2.296997, 'ERGAS': 2.600552, 'SAM': 3.547907}
+
+[2026-05-20 10:42:17] Testing A5_full_without_global_delta | seed=456 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_456/run_3/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_456_run_3_test.log
+[Done] {'PSNR': 40.295975, 'RMSE': 2.464571, 'ERGAS': 2.749797, 'SAM': 3.453538}
+
+[2026-05-20 10:42:26] Testing A5_full_without_global_delta | seed=456 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_456/run_4/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_456_run_4_test.log
+[Done] {'PSNR': 40.432154, 'RMSE': 2.426233, 'ERGAS': 2.743792, 'SAM': 3.450447}
+
+[2026-05-20 10:42:34] Testing A5_full_without_global_delta | seed=789 | run=1
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_789/run_1/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_789_run_1_test.log
+[Done] {'PSNR': 40.081351, 'RMSE': 2.526229, 'ERGAS': 2.82022, 'SAM': 3.515766}
+
+[2026-05-20 10:42:43] Testing A5_full_without_global_delta | seed=789 | run=2
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_789/run_2/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_789_run_2_test.log
+[Done] {'PSNR': 40.23893, 'RMSE': 2.480811, 'ERGAS': 2.784099, 'SAM': 3.481952}
+
+[2026-05-20 10:42:52] Testing A5_full_without_global_delta | seed=789 | run=3
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_789/run_3/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_789_run_3_test.log
+[Done] {'PSNR': 40.517732, 'RMSE': 2.402446, 'ERGAS': 2.698441, 'SAM': 3.465352}
+
+[2026-05-20 10:43:00] Testing A5_full_without_global_delta | seed=789 | run=4
+Checkpoint: /vol/lh/HSMS/Localop_V10/checkpoints_ablation_06/Pavia×4/A5_full_without_global_delta/seed_789/run_4/LocalOpNet_AELF_full/best.pth
+Log: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/logs/A5_full_without_global_delta_seed_789_run_4_test.log
+[Done] {'PSNR': 40.42592, 'RMSE': 2.427975, 'ERGAS': 2.740388, 'SAM': 3.539455}
+
+============================================================
+[All Done]
+Raw CSV     : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/ablation_raw_results.csv
+Summary CSV : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/ablation_summary.csv
+Excel XLSX  : /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06/ablation_results.xlsx
+============================================================
+============================================================
+[Batch Test Finished]
+Finish time: 2026-05-20 10:43:09
+Result root: /vol/lh/HSMS/Localop_V10/test_results_ablation_repeat4_06
+============================================================
